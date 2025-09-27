@@ -75,7 +75,7 @@ const validateSitePass = () => {
     inputs[3].classList.remove("is-valid");
     inputs[3].classList.add("is-invalid");
     textDanger[3].textContent =
-      "Invalid password: must be at least 8 characters, include uppercase, lowercase, number & special character (e.g., Abc@1234)";
+      "Invalid password: must be at least 8 characters, include uppercase, lowercase, number & special character[@ $ ! % * ? &] (e.g., Abc@1234)";
 
     return false;
   } else {
